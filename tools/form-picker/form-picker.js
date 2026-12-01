@@ -254,8 +254,9 @@ function handleFormSelect(actions, form) {
 
   const formUrl = getFormUrl(form.path);
 
-  // Insert as a link that the form block will consume
-  actions.sendHTML(`<p><a href="${formUrl}">${formUrl}</a></p>`);
+  // Insert a Form block table (same shape as DA's Blocks library) so authors
+  // don't have to wrap the link in a block by hand.
+  actions.sendHTML(`<table border="1"><tr><td>form</td></tr><tr><td><a href="${formUrl}">${formUrl}</a></td></tr></table><p></p>`);
   actions.closeLibrary();
 }
 
