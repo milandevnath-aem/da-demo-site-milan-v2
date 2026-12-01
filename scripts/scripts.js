@@ -11,6 +11,9 @@ import {
   loadCSS,
   buildBlock,
 } from './aem.js';
+// dataLayer must exist before blocks decorate (they call window.updateDataLayer)
+import './datalayer.js';
+import { initializeCustomEvents } from './custom-events.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -204,6 +207,8 @@ async function loadLazy(doc) {
  * without impacting the user experience.
  */
 function loadDelayed() {
+  // page-view fires now; it is queued until consent loads Launch (consented.js)
+  initializeCustomEvents();
   import('./consent-check.js');
   // load anything that can be postponed to the latest here
 }
