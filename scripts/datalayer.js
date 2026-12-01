@@ -1,6 +1,6 @@
 // ==========================================
 // DataLayer Management System
-// Ported from public-bodea-site/scripts/datalayer.js.
+// Ported from migration-parent-repo/scripts/datalayer.js.
 // window.dataLayer holds page state; Launch reads it through custom events
 // fired by scripts/custom-events.js.
 // ==========================================
