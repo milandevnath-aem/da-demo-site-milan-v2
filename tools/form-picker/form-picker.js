@@ -6,8 +6,9 @@ import DA_SDK from 'https://da.live/nx/utils/sdk.js';
 // CONFIGURATION - Update these values as needed
 // ============================================
 const CONFIG = {
-  // Full URL to the external forms query index
-  formsIndexUrl: 'https://main--edc-ue--jfoxx.aem.live/query-index-forms.json',
+  // Full URL to the external forms query index.
+  // public-bodea serves /content/forms/af/ue-to-da-forms/<name> at /ue-to-da-forms/<name>.
+  formsIndexUrl: 'https://main--public-bodea-site--milandevnath-aem.aem.live/ue-to-da-forms/query-index.json',
 
   // Filter to identify form pages in the index (set to null to show all)
   pathFilter: null,
